@@ -1,6 +1,6 @@
 ### Hi, I'm Muzhao Tian (田沐钊) 👋
 
-Ph.D. student at **[Fudan NLP Group](https://nlp.fudan.edu.cn/)** (advised by Assoc. Prof. Xiaoqing Zheng) and research intern at the Visual Computing Group, **Microsoft Research Asia**.
+M.S. student at **[Fudan NLP Group](https://nlp.fudan.edu.cn/)** (advised by Assoc. Prof. Xiaoqing Zheng) and research intern at the Visual Computing Group, **Microsoft Research Asia**.
 
 I work on **LLM agents** and **agentic model training**: building the evaluators, environments, and harnesses that train and measure agents, and turning them into rewards and data for RL post-training on long-horizon, open-ended tasks.
 
